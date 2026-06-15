@@ -1,0 +1,33 @@
+# --- Secrets: never commit real credentials ---
+.env
+**/.env
+!.env.example
+
+# --- Python virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python bytecode / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Packaging / build artifacts ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Third-party reference material (kept locally, excluded from the repo) ---
+reference/
+
+# --- Editors / OS ---
+.DS_Store
+.idea/
+.vscode/
+*.swp

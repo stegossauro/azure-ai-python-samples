@@ -1,0 +1,5 @@
+python-dotenv
+azure-core
+azure-ai-textanalytics
+azure-ai-translation-text
+openai
